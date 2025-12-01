@@ -1,0 +1,139 @@
+@import url(<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body{ background-color: black;}
+a{
+    color: white;
+    text-decoration: none;
+
+}
+.navbar{
+    position: fixed;
+    left:0;
+    top: 0;
+    width: 88%;
+    padding: 25px 10%;
+    /* background-color: slateblue; */
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+}
+.navbar .logo{
+    font-size: 30px;
+    font-weight: 700;
+
+}
+.navbar ul{
+    display: flex;
+    justify-content: space-between;
+
+}
+.navbar ul li{
+    list-style: none;
+    margin-left: 35px;
+
+}
+.navbar ul li a{
+    font-size: 20px;
+    font-weight: 500;
+    transition: .5s;
+
+}
+.navbar ul li:hover a,
+navbar ul li:active a{
+    color: green;
+
+}
+.home{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    padding: 60px 9% 0;
+    color: white;
+}
+.home-info h1{
+font-size: 55px;
+margin-top: 80px;
+text-align: center;
+}
+.home-info h2{
+    font-size: 32px;
+    margin-top: -10px;
+    margin-top: 100px;
+}
+.home-info p{
+    font-size: 16px;
+    margin: 10px 0 25px;
+   
+}
+.home-info .btn-sci{
+    display: flex;
+    align-items: center;
+ }
+
+.btn{
+    display:inline-block;
+    padding: 10px 30px;
+    background-color: yellowgreen;
+    border: 2px solid ;
+    border-radius: 40px;
+    box-shadow: 0 0 10px yellowgreen;
+    font-size: 16px;
+    color: gray;
+    font-weight: 600;
+    transition: .5s;
+}
+/* .home-info .liens{
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: rgb(65, 90, 15);
+    border: 2px solid ;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(66, 93, 12);
+    
+
+}  */
+.btn:hover{
+    background: transparent;
+    color: yellowgreen;
+    box-shadow: none;
+}
+.home-info .btn-sci .sci{
+    margin-left: 20px;
+
+}
+.home-info .btn-sci .sci a{
+    display:inline-flex;
+    padding: 8px;
+    border: 2px solid yellowgreen;
+    border-radius: 50%;
+    font-size: 20px;
+    color: yellowgreen;
+    margin:0 8px;
+    transition: .5s;
+    
+}
+ 
+.home-info .btn-sci .sci .btn:hover {
+    box-shadow: 0 0 10px;
+    color: yellowgreen;
+    background: yellow;
+
+}
+.home-img .img-box{
+    width: 32vw;
+    height: 32vw;
+    
+    border-radius: 50%;   
+}
+.home-img img {
+   width: 100%;
+   border-radius: 50%;
+    margin: 50px;
+}
